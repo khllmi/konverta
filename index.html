@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konverta — Alat PDF, Dokumen &amp; Gambar di Browser</title>
+<meta name="description" content="Gabung, pisah, kompres, tanda tangani, dan kunci PDF dengan kata sandi, serta konversi dokumen dan gambar. Gratis, semua diproses di browser tanpa unggah ke server.">
+<meta name="theme-color" content="#F6F5F1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Lewati ke konten</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="Konverta, beranda">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="8" fill="currentColor"/><path d="M11 9v14M11 16l8-7M13.5 14l6 9" stroke="var(--bg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      <span>Konverta</span>
+    </a>
+    <nav class="nav" aria-label="Kategori">
+      <a href="#pdf">PDF</a>
+      <a href="#doc">Dokumen</a>
+      <a href="#img">Gambar</a>
+    </nav>
+    <span class="local" title="Tidak ada file yang dikirim ke server">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 11h12v10H6zM8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      Diproses lokal
+    </span>
+  </div>
+</header>
+
+<main id="app" tabindex="-1">
+  <p class="boot">Memuat alat…</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>Konverta</strong> — alat PDF, dokumen &amp; gambar yang berjalan sepenuhnya di browser Anda. File tidak pernah diunggah.</p>
+    <p class="muted">Pustaka sumber terbuka: pdf-lib, PDF.js, jsPDF, Mammoth, html2pdf.js, JSZip.</p>
+  </div>
+</footer>
+
+<script src="js/lib.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
