@@ -67,6 +67,7 @@ Tambahkan objek ke array `TOOLS` di `js/tools.js`:
 }
 ```
 
+
 ## Catatan
 
 - **Kompres PDF** mengubah halaman menjadi gambar, sehingga teks tidak bisa diseleksi lagi (paling efektif untuk hasil pindaian).
